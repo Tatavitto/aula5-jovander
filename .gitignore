@@ -1,0 +1,3 @@
+# Não enviar pastas de dependências (boa prática)
+node_modules/
+vendor/
